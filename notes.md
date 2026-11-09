@@ -5,4 +5,4 @@
 - git commit -m "message"
 - git push
 - git pull
-- This is my feature branch.
+- This is the REMOTE version.
