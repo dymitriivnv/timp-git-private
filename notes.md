@@ -5,4 +5,3 @@
 - git commit -m "message"
 - git push
 - git pull
-  This is my second Git practice.
